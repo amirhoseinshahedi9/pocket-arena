@@ -1,0 +1,12 @@
+{
+  "name": "pocket-arena-market",
+  "owner": { "name": "Amirhosein Shahedi" },
+  "description": "Home of the Pocket Arena plugin",
+  "plugins": [
+    {
+      "name": "pocket-arena",
+      "source": "./",
+      "description": "A few drafts compete, a fresh judge scores them, and Claude finishes the winner. 4 or 6 subagent calls."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pocket-arena",
+  "description": "A few drafts compete, a fresh judge attacks and scores them, and Claude finishes the winner. Fixed small cost: 4 or 6 subagent calls. Made for the Pro plan.",
+  "version": "0.1.0",
+  "author": { "name": "Amirhosein Shahedi", "url": "https://github.com/amirhoseinshahedi9" },
+  "repository": "https://github.com/amirhoseinshahedi9/pocket-arena",
+  "license": "MIT",
+  "keywords": ["writing", "ideas", "decisions", "subagents", "low-token"]
+}
